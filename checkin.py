@@ -6,7 +6,7 @@ from telethon.sessions import StringSession
 
 # 任务配置：(目标 ID, 消息内容)
 CHAT_MESSAGES = [
-    (7571267394, "/checkin"),
+    ("@sgk520", "/checkin"),
 ]
 
 async def run_account(json_str, index):
